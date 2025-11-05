@@ -1,0 +1,160 @@
+#Entity
+entity.srpextra.hi_creeper.name=Hijacked Creeper
+entity.srpextra.hi_creeperhead.name=Walking Head
+entity.srpextra.hi_skeleton_srpe.name=Hijacked Skeleton
+entity.srpextra.hi_stray.name=Hijacked Stray
+entity.srpextra.hi_skeletonhead.name=Walking Head
+entity.srpextra.sim_witch.name=Assimilated Witch
+entity.srpextra.sim_witchhead.name=Walking Head
+entity.srpextra.sim_vindicator.name=Assimilated Vindicator
+entity.srpextra.sim_vindicatorhead.name=Walking Head
+entity.srpextra.sim_evoker.name=Assimilated Evoker
+entity.srpextra.sim_ocelot.name=Assimilated Ocelot
+entity.srpextra.sim_ocelothead.name=Walking Head
+entity.srpextra.parasite_fangs.name=Parasite Fangs
+entity.srpextra.fer_wolf_srpe.name=Feral Wolf
+entity.srpextra.pri_stalker.name=Stalker
+entity.srpextra.ada_vermin.name=Adapted Vermin
+entity.srpextra.ada_tozoon.name=Adapted Tozoon
+entity.srpextra.tendril_tozoon.name=Tozoon Tendril
+entity.srpextra.wendigo.name=Wendigo
+entity.srpextra.swimming_flesh.name=Swimming Flesh
+entity.srpextra.fer_witch.name=Feral Witch
+entity.srpextra.fer_ocelot.name=Feral Ocelot
+entity.srpextra.ada_stalker.name=Adapted Stalker
+entity.srpextra.tendril_stalker.name=Stalker Tendril
+entity.srpextra.fer_adventurer.name=Feral Adventurer
+entity.srpextra.remain_aqua.name=Remain
+entity.srpextra.gore_aqua.name=Gore
+#End
+
+#Items
+item.srpextra.itemtab.name=§dNULL
+item.srpextra.ada_stalker_drop.name=Stalker Spine
+
+
+item.srpextra.itemmobspawner_hicreeper.name=Spawn Hijacked Creeper
+item.srpextra.itemmobspawner_hicreeperhead.name=Spawn Walking Creeper Head
+item.srpextra.itemmobspawner_hiskeleton_srpe.name=Spawn Hijacked Skeleton
+item.srpextra.itemmobspawner_histray.name=Spawn Hijacked Skeleton Stray
+item.srpextra.itemmobspawner_hiskeletonhead.name=Spawn Walking Skeleton Head
+item.srpextra.itemmobspawner_miku.name=Spawn Stalker
+item.srpextra.itemmobspawner_infwitch.name=Spawn Assimilated Witch
+item.srpextra.itemmobspawner_infwitchhead.name=Spawn Walking Witch Head
+item.srpextra.itemmobspawner_infvindicator.name=Spawn Assimilated Vindicator
+item.srpextra.itemmobspawner_infvindicatorhead.name=Spawn Walking Vindicator Head
+item.srpextra.itemmobspawner_infevoker.name=Spawn Assimilated Evoker
+item.srpextra.itemmobspawner_infocelot.name=Spawn Assimilated Ocelot
+item.srpextra.itemmobspawner_infocelothead.name=Spawn Walking Ocelot Head
+item.srpextra.itemmobspawner_ferwolf_srpe.name=Spawn Feral Wolf
+item.srpextra.itemmobspawner_ikiadapted_srpe.name=Spawn Adapted Vermin
+item.srpextra.itemmobspawner_wymoadapted.name=Spawn Adapted Tozoon
+item.srpextra.itemmobspawner_tendrilwymo.name=Spawn Tozoon Tendril
+item.srpextra.itemmobspawner_fog.name=Spawn Wendigo
+item.srpextra.itemmobspawner_leshaqua.name=Spawn Swimming Flesh
+item.srpextra.itemmobspawner_ferwitch.name=Spawn Feral Witch
+item.srpextra.itemmobspawner_ferocelot.name=Spawn Feral Ocelot
+item.srpextra.itemmobspawner_mikuadapted.name=Spawn Adapted Stalker
+item.srpextra.itemmobspawner_tendrilmiku.name=Spawn Stalker Tendril
+item.srpextra.itemmobspawner_ferplayer.name=Spawn Feral Adventurer
+item.srpextra.itemmobspawner_remainaqua.name=Spawn Remain Aqua
+item.srpextra.itemmobspawner_remainaqua_pri.name=Spawn Primitive Remain Aqua
+item.srpextra.itemmobspawner_remainaqua_ada.name=Spawn Adapted Remain Aqua
+item.srpextra.itemmobspawner_remainaqua_pure.name=Spawn Pure Remain Aqua
+item.srpextra.itemmobspawner_goreaqua.name=Spawn Gore Aqua
+item.srpextra.itemmobspawner_goreaqua_pri.name=Spawn Primitive Gore Aqua
+item.srpextra.itemmobspawner_goreaqua_ada.name=Spawn Adapted Gore Aqua
+item.srpextra.itemmobspawner_goreaqua_pure.name=Spawn Pure Gore Aqua
+
+item.srpextra.itemremains_check.name=Remains Analyzer
+item.srpextra.itemremains_spawn.name=Remains Reviver
+item.srpextra.itemremains_canister.name=Remains Canister
+item.srpextra.itempinfected_startmelting.name=Start Melting
+#End
+
+#CreativeTab
+itemGroup.Scape & Run: Parasites Extra=Scape and Run: Parasites Extra
+#End
+
+#Tooltip
+tooltip.srpextra.itemmobspawner.disabled_by_default=Disabled by default
+tooltip.srpextra.itemmobspawner.wip=WIP
+tooltip.srpextra.itemremains_check.description1=Parasite Remains Analyzer
+tooltip.srpextra.itemremains_spawn.description1=Parasite Reviver from Remains
+#End
+
+#
+tooltip.srpextra.itemremains_check.function.a=The name of the parasite that left its remains:
+tooltip.srpextra.itemremains_spawn.function.a=Awakened:
+tooltip.srpextra.itemremains_canister.function.failed=Failed..
+tooltip.srpextra.itemremains_canister.function.placed=Placed
+tooltip.srpextra.itemremains_canister.function.saved=Saved:
+tooltip.srpextra.itemremains_canister.function.empty=Empty
+#
+
+#Potion
+effect.srpextra:stung=§6Stung
+potion.effect.srpextra:stung=Potion of §6Stung
+splash_potion.effect.srpextra:stung=Splash Potion of §6Stung
+lingering_potion.effect.srpextra:stung=Lingering Potion of §6Stung
+tipped_arrow.effect.srpextra:stung=Arrow of §6Stung
+
+potion.effect.srpextra:strong_stung=Potion of §6Stung II
+splash_potion.effect.srpextra:strong_stung=Splash Potion of §6Stung II
+lingering_potion.effect.srpextra:strong_stung=Lingering Potion of §6Stung II
+tipped_arrow.effect.srpextra:strong_stung=Arrow of §6Stung II
+
+effect.srpextra:confused=§6Confused
+potion.effect.srpextra:confused=Potion of §6Confused
+splash_potion.effect.srpextra:confused=Splash Potion of §6Confused
+lingering_potion.effect.srpextra:confused=Lingering Potion of §6Confused
+tipped_arrow.effect.srpextra:confused=Arrow of §6Confused
+
+potion.effect.srpextra:strong_confused=Potion of §6Confused II
+splash_potion.effect.srpextra:strong_confused=Splash Potion of §6Confused II
+lingering_potion.effect.srpextra:strong_confused=Lingering Potion of §6Confused II
+tipped_arrow.effect.srpextra:strong_confused=Arrow of §6Confused II
+#End
+
+#Damage
+death.attack.srpextra.stung=%1$s was shocked to death by Stung
+#End
+
+#Parasite Type
+srpextra.parasite_type.tendril=Tendril
+srpextra.parasite_type.head=Head
+srpextra.parasite_type.inborn=Inborn Parasite
+srpextra.parasite_type.infected=Assimilated (Infected) Parasite
+srpextra.parasite_type.feral=Feral Parasite
+srpextra.parasite_type.hijacked=Hijacked Parasite
+srpextra.parasite_type.primitive=Primitive Parasite
+srpextra.parasite_type.adapted=Adapted Parasite
+srpextra.parasite_type.crude=Crude Parasite
+srpextra.parasite_type.pure=Pure Parasite
+srpextra.parasite_type.derived=Derived (Cosmical) Parasite
+srpextra.parasite_type.nexus=Nexus Parasite
+srpextra.parasite_type.deterrent=Deterrent Parasite
+srpextra.parasite_type.preeminent=Preeminent Parasite
+srpextra.parasite_type.ancient=Ancient Parasite
+#but
+srpextra.parasite_type_but=, but it is a
+#End
+
+
+#Sound subtitles
+subtitles.hiskeleton_srpedeath=Hijacked skeleton dying
+subtitles.hiskeleton_srpehurt=Distorted bwoomps
+subtitles.hiskeleton_srpeliving=Otherworldly vwoomps
+subtitles.hiskeleton_srpestep=Steps
+
+subtitles.hicreeperdeath=Hijacked creeper dies
+subtitles.hicreeperliving=Creepy hissing
+
+subtitles.infvindicatorliving=Assimilated vindicator screams
+subtitles.infvindicatorhurt=Assimilated vindicator howling
+subtitles.infvindicatordeath=Assimilated vindicator dying
+
+subtitles.infocelotliving=Creepy hissing
+subtitles.infocelotdeath=Assimilated ocelot dying
+subtitles.infocelothurt=Distorted yips
+#End

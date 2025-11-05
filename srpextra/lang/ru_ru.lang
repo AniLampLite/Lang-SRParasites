@@ -1,0 +1,160 @@
+#Entity
+entity.srpextra.hi_creeper.name=Захваченный Крипер
+entity.srpextra.hi_creeperhead.name=Ходячая голова
+entity.srpextra.hi_skeleton_srpe.name=Захваченный Скелет
+entity.srpextra.hi_stray.name=Захваченный Зимогор
+entity.srpextra.hi_skeletonhead.name=Ходячая голова
+entity.srpextra.sim_witch.name=Ассимилированная Ведьма
+entity.srpextra.sim_witchhead.name=Ходячая голова
+entity.srpextra.sim_vindicator.name=Ассимилированный Поборник
+entity.srpextra.sim_vindicatorhead.name=Ходячая голова
+entity.srpextra.sim_evoker.name=Ассимилированный Заклинатель
+entity.srpextra.sim_ocelot.name=Ассимилированный Оцелот
+entity.srpextra.sim_ocelothead.name=Ходячая голова
+entity.srpextra.parasite_fangs.name=Паразитические клыки
+entity.srpextra.fer_wolf_srpe.name=Бешеный Волк
+entity.srpextra.pri_stalker.name=Сталкер
+entity.srpextra.ada_vermin.name=Адаптировавшийся Вредитель
+entity.srpextra.ada_tozoon.name=Адаптировавшийся Тозун
+entity.srpextra.tendril_tozoon.name=Щупальце Тозуна
+entity.srpextra.wendigo.name=Вендиго
+entity.srpextra.swimming_flesh.name=Плавающая плоть
+entity.srpextra.fer_witch.name=Бешеная Ведьма
+entity.srpextra.fer_ocelot.name=Бешеный Оцелот
+entity.srpextra.ada_stalker.name=Адаптировавшийся Сталкер
+entity.srpextra.tendril_stalker.name=Щупальце Сталкера
+entity.srpextra.fer_adventurer.name=Бешеный Путешественник
+entity.srpextra.remain_aqua.name=Останки
+entity.srpextra.gore_aqua.name=Останки
+#End
+
+#Items
+item.srpextra.itemtab.name=§dNULL
+item.srpextra.ada_stalker_drop.name=Позвоночник сталкера
+
+
+item.srpextra.itemmobspawner_hicreeper.name=Призвать Захваченного Крипера
+item.srpextra.itemmobspawner_hicreeperhead.name=Призвать ходячую голову Захваченного Крипера
+item.srpextra.itemmobspawner_hiskeleton_srpe.name=Призвать Захваченного Скелета
+item.srpextra.itemmobspawner_histray.name=Призвать Захваченного Зимогора
+item.srpextra.itemmobspawner_hiskeletonhead.name=Призвать ходячую голову Захваченного Зимогора
+item.srpextra.itemmobspawner_miku.name=Призвать Сталкера
+item.srpextra.itemmobspawner_infwitch.name=Призвать Ассимилированную Ведьму
+item.srpextra.itemmobspawner_infwitchhead.name=Призвать ходячую голову Ассимилированной Ведьмы
+item.srpextra.itemmobspawner_infvindicator.name=Призвать Ассимилированного Поборника
+item.srpextra.itemmobspawner_infvindicatorhead.name=Призвать ходячую голову Ассимилированного Поборника
+item.srpextra.itemmobspawner_infevoker.name=Призвать Ассимилированного Вызывателя
+item.srpextra.itemmobspawner_infocelot.name=Призвать Ассимилированного Оцелота
+item.srpextra.itemmobspawner_infocelothead.name=Призвать ходячую голову Ассимилированного Оцелота
+item.srpextra.itemmobspawner_ferwolf_srpe.name=Призвать Бешеного Волка
+item.srpextra.itemmobspawner_ikiadapted_srpe.name=Призвать Адаптировавшегося Вредителя
+item.srpextra.itemmobspawner_wymoadapted.name=Призвать Адаптировавшегося Тозуна
+item.srpextra.itemmobspawner_tendrilwymo.name=Призвать щупальце Тозуна
+item.srpextra.itemmobspawner_fog.name=Призвать Вендиго
+item.srpextra.itemmobspawner_leshaqua.name=Призвать Плавающую плоть
+item.srpextra.itemmobspawner_ferwitch.name=Призвать Бешеную Ведьму
+item.srpextra.itemmobspawner_ferocelot.name=Призвать Бешеного Оцелота
+item.srpextra.itemmobspawner_mikuadapted.name=Призвать Адаптировавшегося Сталкера
+item.srpextra.itemmobspawner_tendrilmiku.name=Призвать Щупальце Сталкера
+item.srpextra.itemmobspawner_ferplayer.name=Призвать Бешеного Путешественника
+item.srpextra.itemmobspawner_remainaqua.name=Призвать Морские Останки
+item.srpextra.itemmobspawner_remainaqua_pri.name=Призвать Примитивные Морские Останки
+item.srpextra.itemmobspawner_remainaqua_ada.name=Призвать Адаптировавшиеся Морские Останки
+item.srpextra.itemmobspawner_remainaqua_pure.name=Призвать Чистые Морские Останки
+item.srpextra.itemmobspawner_goreaqua.name=Призвать Морские Останки
+item.srpextra.itemmobspawner_goreaqua_pri.name=Призвать Примитивные Морские Останки
+item.srpextra.itemmobspawner_goreaqua_ada.name=Призвать Адаптировавшиеся Морские Останки
+item.srpextra.itemmobspawner_goreaqua_pure.name=Призвать Чистые Морские Останки
+
+item.srpextra.itemremains_check.name=Анализатор останков
+item.srpextra.itemremains_spawn.name=Оживитель останков
+item.srpextra.itemremains_canister.name=Канистра для останков
+item.srpextra.itempinfected_startmelting.name=Расплавитель
+#End
+
+#CreativeTab
+itemGroup.Scape & Run: Parasites Extra=Scape and Run: Parasites Extra
+#End
+
+#Tooltip
+tooltip.srpextra.itemmobspawner.disabled_by_default=Disabled by default
+tooltip.srpextra.itemmobspawner.wip=WIP
+tooltip.srpextra.itemremains_check.description1=Анализатор паразитических останков
+tooltip.srpextra.itemremains_spawn.description1=Оживитель паразитических останков
+#End
+
+#
+tooltip.srpextra.itemremains_check.function.a=Имя паразита оставившего эти останки:
+tooltip.srpextra.itemremains_spawn.function.a=Пробуждено:
+tooltip.srpextra.itemremains_canister.function.failed=Неудача..
+tooltip.srpextra.itemremains_canister.function.placed=Установлено
+tooltip.srpextra.itemremains_canister.function.saved=Сохранено:
+tooltip.srpextra.itemremains_canister.function.empty=Пусто
+#
+
+#Potion
+effect.srpextra:stung=§6Ужален
+potion.effect.srpextra:stung=§6Жалящее зелье
+splash_potion.effect.srpextra:stung=§6Жалящее взрывное зелье
+lingering_potion.effect.srpextra:stung=§6Жалящее туманное зелье
+tipped_arrow.effect.srpextra:stung=§6Жалящая стрела
+
+potion.effect.srpextra:strong_stung=§6Жалящее зелье II
+splash_potion.effect.srpextra:strong_stung=§6Жалящее взрывное зелье II
+lingering_potion.effect.srpextra:strong_stung=§6Жалящее туманное зелье II
+tipped_arrow.effect.srpextra:strong_stung=§6Жалящая стрела II
+
+effect.srpextra:confused=§6Запутан
+potion.effect.srpextra:confused=§6Запутывающее зелье
+splash_potion.effect.srpextra:confused=§6Запутывающее взрывное зелье
+lingering_potion.effect.srpextra:confused=§6Запутывающее туманное зелье
+tipped_arrow.effect.srpextra:confused=§6Запутывающая стрела
+
+potion.effect.srpextra:strong_confused=§6Запутывающее взрывное зелье II
+splash_potion.effect.srpextra:strong_confused=§6Запутывающее взрывное зелье II
+lingering_potion.effect.srpextra:strong_confused=§6Запутывающее туманное зелье II
+tipped_arrow.effect.srpextra:strong_confused=§6Запутывающая стрела II
+#End
+
+#Damage
+death.attack.srpextra.stung=%1$s был зажален досмерти
+#End
+
+#Parasite Type
+srpextra.parasite_type.tendril=Щупальце
+srpextra.parasite_type.head=Голова
+srpextra.parasite_type.inborn=Врождённый паразит
+srpextra.parasite_type.infected=Ассимилированный (заражённый) паразит
+srpextra.parasite_type.feral=Бешеный паразит
+srpextra.parasite_type.hijacked=Захваченный паразит
+srpextra.parasite_type.primitive=Примитивный паразит
+srpextra.parasite_type.adapted=Адаптировавшийся паразит
+srpextra.parasite_type.crude=Грубый паразит
+srpextra.parasite_type.pure=Чистый паразит
+srpextra.parasite_type.derived=Выведенный (космический) паразит
+srpextra.parasite_type.nexus=Нексус-паразит
+srpextra.parasite_type.deterrent=Сдерживающий паразит
+srpextra.parasite_type.preeminent=Выдающийся паразит
+srpextra.parasite_type.ancient=Древний паразит
+#but
+srpextra.parasite_type_but=, но это
+#End
+
+
+#Sound subtitles
+subtitles.hiskeleton_srpedeath=Захваченный Скелет погибает
+subtitles.hiskeleton_srpehurt=Distorted bwoomps
+subtitles.hiskeleton_srpeliving=Otherworldly vwoomps
+subtitles.hiskeleton_srpestep=Шаги
+
+subtitles.hicreeperdeath=Захваченный Крипер погибает
+subtitles.hicreeperliving=Жуткое шипение
+
+subtitles.infvindicatorliving=Ассимилированный Поборник кричит
+subtitles.infvindicatorhurt=Ассимилированный Поборник завывает
+subtitles.infvindicatordeath=Ассимилированный Поборник погибает
+
+subtitles.infocelotliving=Жуткое шипение
+subtitles.infocelotdeath=Ассимилированный Оцелот погибает
+subtitles.infocelothurt=Искажённые вопли
+#End

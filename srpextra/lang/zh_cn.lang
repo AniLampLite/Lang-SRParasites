@@ -1,0 +1,159 @@
+#Entity
+entity.srpextra.hi_creeper.name=被劫持的苦力怕
+entity.srpextra.hi_creeperhead.name=行走头颅
+entity.srpextra.hi_skeleton_srpe.name=被劫持的骷髅
+entity.srpextra.hi_stray.name=被劫持的流髑
+entity.srpextra.hi_skeletonhead.name=行走头颅
+entity.srpextra.sim_witch.name=被同化的女巫
+entity.srpextra.sim_witchhead.name=行走头颅
+entity.srpextra.sim_vindicator.name=被同化的卫道士
+entity.srpextra.sim_vindicatorhead.name=行走头颅
+entity.srpextra.sim_evoker.name=被同化的唤魔者
+entity.srpextra.sim_ocelot.name=被同化的豹猫
+entity.srpextra.sim_ocelothead.name=行走头颅
+entity.srpextra.parasite_fangs.name=寄体尖牙
+entity.srpextra.fer_wolf_srpe.name=狂化狼
+entity.srpextra.pri_stalker.name=盯梢客
+entity.srpextra.ada_vermin.name=适应育害兽
+entity.srpextra.ada_tozoon.name=Adapted Tozoon
+entity.srpextra.tendril_tozoon.name=Tozoon Tendril
+entity.srpextra.wendigo.name=Wendigo
+entity.srpextra.swimming_flesh.name=Swimming Flesh
+entity.srpextra.fer_witch.name=Feral Witch
+entity.srpextra.fer_ocelot.name=Feral Ocelot
+entity.srpextra.ada_stalker.name=Adapted Stalker
+entity.srpextra.tendril_stalker.name=Stalker Tendril
+entity.srpextra.fer_adventurer.name=Feral Adventurer
+entity.srpextra.remain_aqua.name=Remain
+entity.srpextra.gore_aqua.name=Gore
+#End
+
+#Items
+item.srpextra.itemtab.name=§d無
+item.srpextra.ada_stalker_drop.name=Stalker Spine
+
+
+item.srpextra.itemmobspawner_hicreeper.name=被劫持的苦力怕刷怪蛋
+item.srpextra.itemmobspawner_hicreeperhead.name=行走苦力怕头颅刷怪蛋
+item.srpextra.itemmobspawner_hiskeleton_srpe.name=被劫持的骷髅刷怪蛋
+item.srpextra.itemmobspawner_histray.name=被劫持的流髑刷怪蛋
+item.srpextra.itemmobspawner_hiskeletonhead.name=行走骷髅头颅刷怪蛋
+item.srpextra.itemmobspawner_miku.name=盯梢客刷怪蛋
+item.srpextra.itemmobspawner_infwitch.name=被同化的女巫刷怪蛋
+item.srpextra.itemmobspawner_infwitchhead.name=行走女巫头颅刷怪蛋
+item.srpextra.itemmobspawner_infvindicator.name=被同化的卫道士刷怪蛋
+item.srpextra.itemmobspawner_infvindicatorhead.name=行走卫道士头颅刷怪蛋
+item.srpextra.itemmobspawner_infevoker.name=被同化的唤魔者刷怪蛋
+item.srpextra.itemmobspawner_infocelot.name=被同化的豹猫刷怪蛋
+item.srpextra.itemmobspawner_infocelothead.name=行走豹猫头颅刷怪蛋
+item.srpextra.itemmobspawner_ferwolf_srpe.name=狂化狼刷怪蛋
+item.srpextra.itemmobspawner_ikiadapted_srpe.name=适应育害兽刷怪蛋
+item.srpextra.itemmobspawner_wymoadapted.name=Spawn Adapted Tozoon
+item.srpextra.itemmobspawner_tendrilwymo.name=Spawn Tozoon Tendril
+item.srpextra.itemmobspawner_fog.name=Spawn Wendigo
+item.srpextra.itemmobspawner_leshaqua.name=Spawn Swimming Flesh
+item.srpextra.itemmobspawner_ferwitch.name=Spawn Feral Witch
+item.srpextra.itemmobspawner_ferocelot.name=Spawn Feral Ocelot
+item.srpextra.itemmobspawner_mikuadapted.name=Spawn Adapted Stalker
+item.srpextra.itemmobspawner_tendrilmiku.name=Spawn Stalker Tendril
+item.srpextra.itemmobspawner_ferplayer.name=Spawn Feral Adventurer
+item.srpextra.itemmobspawner_remainaqua.name=Spawn Remain Aqua
+item.srpextra.itemmobspawner_remainaqua_pri.name=Spawn Primitive Remain Aqua
+item.srpextra.itemmobspawner_remainaqua_ada.name=Spawn Adapted Remain Aqua
+item.srpextra.itemmobspawner_remainaqua_pure.name=Spawn Pure Remain Aqua
+item.srpextra.itemmobspawner_goreaqua.name=Spawn Gore Aqua
+item.srpextra.itemmobspawner_goreaqua_pri.name=Spawn Primitive Gore Aqua
+item.srpextra.itemmobspawner_goreaqua_ada.name=Spawn Adapted Gore Aqua
+item.srpextra.itemmobspawner_goreaqua_pure.name=Spawn Pure Gore Aqua
+
+item.srpextra.itemremains_check.name=遗骸分析器
+item.srpextra.itemremains_spawn.name=遗骸复生器
+item.srpextra.itemremains_canister.name=遗骸存储罐
+item.srpextra.itempinfected_startmelting.name=速融之杖
+#End
+
+#CreativeTab
+itemGroup.Scape & Run: Parasites Extra=逃逸：寄生体扩展
+#End
+
+#Tooltip
+tooltip.srpextra.itemmobspawner.disabled_by_default=Disabled by default
+tooltip.srpextra.itemmobspawner.wip=WIP
+tooltip.srpextra.itemremains_check.description1=寄生体遗骸分析器
+tooltip.srpextra.itemremains_spawn.description1=可使得寄生体依靠遗骸复活
+#End
+
+#
+tooltip.srpextra.itemremains_check.function.a=此遗骸所屬寄生体：
+tooltip.srpextra.itemremains_spawn.function.a=复活：
+tooltip.srpextra.itemremains_canister.function.failed=失敗……
+tooltip.srpextra.itemremains_canister.function.placed=放置
+tooltip.srpextra.itemremains_canister.function.saved=已存储殘骸來源：
+tooltip.srpextra.itemremains_canister.function.empty=空
+#
+
+#Potion
+effect.srpextra:stung=§6螫咬
+potion.effect.srpextra:stung=§6螫咬§f药水
+splash_potion.effect.srpextra:stung=喷溅型§6螫咬§f药水
+lingering_potion.effect.srpextra:stung=滞留型§6螫咬§f药水
+tipped_arrow.effect.srpextra:stung=§6螫咬§f之箭
+
+potion.effect.srpextra:strong_stung=§6螫咬 II§f药水
+splash_potion.effect.srpextra:strong_stung=喷溅型§6螫咬 II§f药水
+lingering_potion.effect.srpextra:strong_stung=滞留型§6螫咬 II§f药水
+tipped_arrow.effect.srpextra:strong_stung=§6螫咬 II§f之箭
+
+effect.srpextra:confused=§6Confused
+potion.effect.srpextra:confused=Potion of §6Confused
+splash_potion.effect.srpextra:confused=Splash Potion of §6Confused
+lingering_potion.effect.srpextra:confused=Lingering Potion of §6Confused
+tipped_arrow.effect.srpextra:confused=Arrow of §6Confused
+
+potion.effect.srpextra:strong_confused=Potion of §6Confused II
+splash_potion.effect.srpextra:strong_confused=Splash Potion of §6Confused II
+lingering_potion.effect.srpextra:strong_confused=Lingering Potion of §6Confused II
+tipped_arrow.effect.srpextra:strong_confused=Arrow of §6Confused II
+#End
+
+#Damage
+death.attack.srpextra.stung=%1$s 被螫咬致死
+#End
+
+#Parasite Type
+srpextra.parasite_type.tendril=卷须
+srpextra.parasite_type.head=头颅
+srpextra.parasite_type.inborn=先天种
+srpextra.parasite_type.infected=同化种
+srpextra.parasite_type.feral=狂化种
+srpextra.parasite_type.hijacked=劫持种
+srpextra.parasite_type.primitive=原始种
+srpextra.parasite_type.adapted=适应种
+srpextra.parasite_type.crude=粗制种
+srpextra.parasite_type.pure=纯粹种
+srpextra.parasite_type.derived=衍生种
+srpextra.parasite_type.nexus=连结种
+srpextra.parasite_type.deterrent=威慑种
+srpextra.parasite_type.preeminent=卓越种
+srpextra.parasite_type.ancient=始祖种
+#but
+srpextra.parasite_type_but=，但它是
+#End
+
+
+#Sound subtitles
+subtitles.hiskeleton_srpedeath=Hijacked skeleton dying
+subtitles.hiskeleton_srpehurt=Distorted bwoomps
+subtitles.hiskeleton_srpeliving=Otherworldly vwoomps
+subtitles.hiskeleton_srpestep=Steps
+
+subtitles.hicreeperdeath=Hijacked creeper dies
+subtitles.hicreeperliving=Creepy hissing
+
+subtitles.infvindicatorliving=Assimilated vindicator screams
+subtitles.infvindicatorhurt=Assimilated vindicator howling
+subtitles.infvindicatordeath=Assimilated vindicator dying
+
+subtitles.infocelotliving=Creepy hissing
+subtitles.infocelotdeath=Assimilated ocelot dying
+subtitles.infocelothurt=Distorted yips

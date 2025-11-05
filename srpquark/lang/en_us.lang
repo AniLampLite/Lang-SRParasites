@@ -1,0 +1,24 @@
+#Entity
+entity.srpquark.hi_pirate.name=Hijacked Pirate
+entity.srpquark.hi_ashen.name=Hijacked Ashen
+entity.srpquark.sim_dweller.name=Assimilated Dweller
+entity.srpquark.sim_archaeologist.name=Assimilated Archaeologist
+entity.srpquark.sim_stoneling.name=Assimilated Stoneling
+entity.srpquark.sim_crab.name=Assimilated Crab
+entity.srpquark.sim_frog.name=Assimilated Frog
+#End
+
+
+#Items
+item.srpquark.itemmobspawner_hipirate.name=Spawn Hijacked Pirate
+item.srpquark.itemmobspawner_hiashen.name=Spawn Hijacked Ashen
+item.srpquark.itemmobspawner_infdweller.name=Spawn Assimilated Dweller
+item.srpquark.itemmobspawner_infarchaeologist.name=Spawn Assimilated Archaeologist
+item.srpquark.itemmobspawner_infstoneling.name=Spawn Assimilated Stoneling
+item.srpquark.itemmobspawner_infcrab.name=Spawn Assimilated Crab
+item.srpquark.itemmobspawner_inffrog.name=Spawn Assimilated Frog
+#End
+
+
+#Tooltip
+#End

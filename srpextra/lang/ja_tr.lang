@@ -1,0 +1,160 @@
+#Entity
+entity.srpextra.hi_creeper.name=乗取られたクリーパー
+entity.srpextra.hi_creeperhead.name=歩く頭
+entity.srpextra.hi_skeleton_srpe.name=乗取られたスケルトン
+entity.srpextra.hi_stray.name=乗取られたストレイ
+entity.srpextra.hi_skeletonhead.name=歩く頭
+entity.srpextra.sim_witch.name=降伏のウィッチ
+entity.srpextra.sim_witchhead.name=歩く頭
+entity.srpextra.sim_vindicator.name=降伏のヴィンディケーター
+entity.srpextra.sim_vindicatorhead.name=歩く頭
+entity.srpextra.sim_evoker.name=降伏のエヴォーカー
+entity.srpextra.sim_ocelot.name=降伏のヤマネコ
+entity.srpextra.sim_ocelothead.name=歩く頭
+entity.srpextra.parasite_fangs.name=寄妖尖牙
+entity.srpextra.fer_wolf_srpe.name=狂気のオオカミ
+entity.srpextra.pri_stalker.name=跡見妖
+entity.srpextra.ada_vermin.name=順応悪殖妖
+entity.srpextra.ada_tozoon.name=Adapted Tozoon
+entity.srpextra.tendril_tozoon.name=Tozoon Tendril
+entity.srpextra.wendigo.name=Wendigo
+entity.srpextra.swimming_flesh.name=Swimming Flesh
+entity.srpextra.fer_witch.name=Feral Witch
+entity.srpextra.fer_ocelot.name=Feral Ocelot
+entity.srpextra.ada_stalker.name=Adapted Stalker
+entity.srpextra.tendril_stalker.name=Stalker Tendril
+entity.srpextra.fer_adventurer.name=Feral Adventurer
+entity.srpextra.remain_aqua.name=Remain
+entity.srpextra.gore_aqua.name=Gore
+#End
+
+#Items
+item.srpextra.itemtab.name=§d無
+item.srpextra.ada_stalker_drop.name=Stalker Spine
+
+
+item.srpextra.itemmobspawner_hicreeper.name=スポーン 乗取られたクリーパー
+item.srpextra.itemmobspawner_hicreeperhead.name=スポーン クリーパーの歩く頭
+item.srpextra.itemmobspawner_hiskeleton_srpe.name=スポーン 乗取られたスケルトン
+item.srpextra.itemmobspawner_histray.name=スポーン 乗取られたストレイ
+item.srpextra.itemmobspawner_hiskeletonhead.name=スポーン スケルトンの歩く頭
+item.srpextra.itemmobspawner_miku.name=スポーン 跡見妖
+item.srpextra.itemmobspawner_infwitch.name=スポーン 降伏のウィッチ
+item.srpextra.itemmobspawner_infwitchhead.name=スポーン ウィッチの歩く頭
+item.srpextra.itemmobspawner_infvindicator.name=スポーン 降伏のヴィンディケーター
+item.srpextra.itemmobspawner_infvindicatorhead.name=スポーン ヴィンディケーターの歩く頭
+item.srpextra.itemmobspawner_infevoker.name=スポーン 降伏のエヴォーカー
+item.srpextra.itemmobspawner_infocelot.name=スポーン 降伏のヤマネコ
+item.srpextra.itemmobspawner_infocelothead.name=スポーン ヤマネコの歩く頭
+item.srpextra.itemmobspawner_ferwolf_srpe.name=スポーン 狂気のオオカミ
+item.srpextra.itemmobspawner_ikiadapted_srpe.name=スポーン 順応悪殖妖
+item.srpextra.itemmobspawner_wymoadapted.name=Spawn Adapted Tozoon
+item.srpextra.itemmobspawner_tendrilwymo.name=Spawn Tozoon Tendril
+item.srpextra.itemmobspawner_fog.name=Spawn Wendigo
+item.srpextra.itemmobspawner_leshaqua.name=Spawn Swimming Flesh
+item.srpextra.itemmobspawner_ferwitch.name=Spawn Feral Witch
+item.srpextra.itemmobspawner_ferocelot.name=Spawn Feral Ocelot
+item.srpextra.itemmobspawner_mikuadapted.name=Spawn Adapted Stalker
+item.srpextra.itemmobspawner_tendrilmiku.name=Spawn Stalker Tendril
+item.srpextra.itemmobspawner_ferplayer.name=Spawn Feral Adventurer
+item.srpextra.itemmobspawner_remainaqua.name=Spawn Remain Aqua
+item.srpextra.itemmobspawner_remainaqua_pri.name=Spawn Primitive Remain Aqua
+item.srpextra.itemmobspawner_remainaqua_ada.name=Spawn Adapted Remain Aqua
+item.srpextra.itemmobspawner_remainaqua_pure.name=Spawn Pure Remain Aqua
+item.srpextra.itemmobspawner_goreaqua.name=Spawn Gore Aqua
+item.srpextra.itemmobspawner_goreaqua_pri.name=Spawn Primitive Gore Aqua
+item.srpextra.itemmobspawner_goreaqua_ada.name=Spawn Adapted Gore Aqua
+item.srpextra.itemmobspawner_goreaqua_pure.name=Spawn Pure Gore Aqua
+
+item.srpextra.itemremains_check.name=遺骸分析装置
+item.srpextra.itemremains_spawn.name=遺骸蘇生装置
+item.srpextra.itemremains_canister.name=遺骸収納タンク
+item.srpextra.itempinfected_startmelting.name=速融の杖
+#End
+
+#CreativeTab
+itemGroup.Scape & Run: Parasites Extra=逃逸：寄生妖擴展
+#End
+
+#Tooltip
+tooltip.srpextra.itemmobspawner.disabled_by_default=Disabled by default
+tooltip.srpextra.itemmobspawner.wip=WIP
+tooltip.srpextra.itemremains_check.description1=寄妖遺骸分析装置
+tooltip.srpextra.itemremains_spawn.description1=寄妖が遺骸に頼って蘇生できるようにする
+
+#End
+
+#
+tooltip.srpextra.itemremains_check.function.a=この遺骸に属する寄妖：
+tooltip.srpextra.itemremains_spawn.function.a=蘇生：
+tooltip.srpextra.itemremains_canister.function.failed=失敗……
+tooltip.srpextra.itemremains_canister.function.placed=置
+tooltip.srpextra.itemremains_canister.function.saved=収納済みの遺骸の出所：
+tooltip.srpextra.itemremains_canister.function.empty=空
+#
+
+#Potion
+effect.srpextra:stung=§6螫
+potion.effect.srpextra:stung=§6螫§fのポーション
+splash_potion.effect.srpextra:stung=§6螫§fのスプラッシュポーション
+lingering_potion.effect.srpextra:stung=§6螫§fの残留ポーション
+tipped_arrow.effect.srpextra:stung=§6螫§fの矢
+
+potion.effect.srpextra:strong_stung=§6螫 II§fのポーション
+splash_potion.effect.srpextra:strong_stung=§6螫 II§fのスプラッシュポーション
+lingering_potion.effect.srpextra:strong_stung=§6螫 II§fの残留ポーション
+tipped_arrow.effect.srpextra:strong_stung=§6螫 II§fの矢
+
+effect.srpextra:confused=§6Confused
+potion.effect.srpextra:confused=Potion of §6Confused
+splash_potion.effect.srpextra:confused=Splash Potion of §6Confused
+lingering_potion.effect.srpextra:confused=Lingering Potion of §6Confused
+tipped_arrow.effect.srpextra:confused=Arrow of §6Confused
+
+potion.effect.srpextra:strong_confused=Potion of §6Confused II
+splash_potion.effect.srpextra:strong_confused=Splash Potion of §6Confused II
+lingering_potion.effect.srpextra:strong_confused=Lingering Potion of §6Confused II
+tipped_arrow.effect.srpextra:strong_confused=Arrow of §6Confused II
+#End
+
+#Damage
+death.attack.srpextra.stung=%1$s しばされて死に至る
+#End
+
+#Parasite Type
+srpextra.parasite_type.tendril=巻き鬚
+srpextra.parasite_type.head=頭
+srpextra.parasite_type.inborn=先天種
+srpextra.parasite_type.infected=降伏種
+srpextra.parasite_type.feral=狂気種
+srpextra.parasite_type.hijacked=乗取種
+srpextra.parasite_type.primitive=原神種
+srpextra.parasite_type.adapted=順応種
+srpextra.parasite_type.crude=粗雑種
+srpextra.parasite_type.pure=純粋種
+srpextra.parasite_type.derived=衍生種
+srpextra.parasite_type.nexus=连结種
+srpextra.parasite_type.deterrent=抑止種
+srpextra.parasite_type.preeminent=抜群種
+srpextra.parasite_type.ancient=太古種
+#but
+srpextra.parasite_type_but=、しかしそれは
+#End
+
+
+#Sound subtitles
+subtitles.hiskeleton_srpedeath=Hijacked skeleton dying
+subtitles.hiskeleton_srpehurt=Distorted bwoomps
+subtitles.hiskeleton_srpeliving=Otherworldly vwoomps
+subtitles.hiskeleton_srpestep=Steps
+
+subtitles.hicreeperdeath=Hijacked creeper dies
+subtitles.hicreeperliving=Creepy hissing
+
+subtitles.infvindicatorliving=Assimilated vindicator screams
+subtitles.infvindicatorhurt=Assimilated vindicator howling
+subtitles.infvindicatordeath=Assimilated vindicator dying
+
+subtitles.infocelotliving=Creepy hissing
+subtitles.infocelotdeath=Assimilated ocelot dying
+subtitles.infocelothurt=Distorted yips
